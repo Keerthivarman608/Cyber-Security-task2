@@ -1,0 +1,20 @@
+From: Microsoft Account Team <security-update@m1crosoft-support.com>
+Subject: Action Required: Unusual Sign-in Activity Detected
+
+Dear User,
+
+We detected an unusual sign-in attempt to your Microsoft account from a suspicious location.
+
+Sign-in details:
+Date: 04-Aug-2025
+Location: Moscow, Russia
+Device: Windows 10 - Chrome
+
+If this was not you, please secure your account immediately using the link below:
+
+https://microsoft-alert-login-auth.com/verify
+
+Failure to take action within 24 hours will result in temporary account suspension.
+
+Thank you,
+Microsoft Account Security Team
